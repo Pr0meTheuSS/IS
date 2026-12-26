@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.23)
+project(pki_labs CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(OpenSSL REQUIRED)
+add_subdirectory(lab1_pki)
+add_subdirectory(lab2_mac)
+add_subdirectory(lab3_keydist)
